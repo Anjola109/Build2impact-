@@ -1,0 +1,267 @@
+    <!DOCTYPE html>  
+<html lang="en">  
+<head>  
+
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+
+<title>Build2impact | Web & Design Services</title>  
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">  
+
+<style>  
+
+body {  
+  font-family: sans-serif;  
+  line-height: 1.6;  
+  color: #fff;  
+  max-width: 600px;  
+  margin: 0 auto;  
+  padding: 20px;  
+  text-align: center;  
+
+  background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #00c6ff);  
+  background-size: 400% 400%;  
+  animation: bg 12s ease infinite;  
+}  
+
+@keyframes bg {  
+  0% { background-position: 0% }  
+  50% { background-position: 100% }  
+  100% { background-position: 0% }  
+}  
+
+.navbar {  
+  display: flex;  
+  justify-content: space-between;  
+  align-items: center;  
+  padding: 12px 15px;  
+  background: rgba(0,0,0,0.4);  
+  border-radius: 10px;  
+  margin-bottom: 20px;  
+}  
+
+.logo {  
+  font-weight: bold;  
+}  
+
+/* SLIDER */
+.slider {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  height: 250px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.slides {
+  display: flex;
+  width: 300%;
+  animation: slide 10s infinite;
+}
+
+.slide {
+  width: 100%;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+.text-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  background: rgba(0,0,0,0.4);
+
+
+}
+
+/* ANIMATION */
+@keyframes slide {
+  0% { transform: translateX(0%); }
+  33% { transform: translateX(-100%); }
+  66% { transform: translateX(-200%); }
+  100% { transform: translateX(0%); }
+}
+
+.box {  
+  background: rgba(255,255,255,0.1);  
+  padding: 15px;  
+  border-radius: 10px;  
+  margin: 15px 0;  
+}  
+
+.services {  
+  display: grid;  
+  gap: 10px;  
+  margin-top: 10px;  
+}  
+
+.card {  
+  background: rgba(255,255,255,0.1);  
+  padding: 15px;  
+  border-radius: 10px;  
+  transition: 0.3s;  
+  cursor: pointer;  
+}  
+
+.card:hover {  
+  transform: scale(1.05);  
+  background: rgba(0, 198, 255, 0.3);  
+}  
+
+input, textarea {  
+  width: 100%;  
+  padding: 10px;  
+  margin: 8px 0;  
+  border-radius: 5px;  
+  border: none;  
+}  
+
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg,#00aaff,#00ffcc);
+  font-weight: bold;
+  cursor: pointer; 
+
+}  
+
+.whatsapp, .tiktok {  
+  position: fixed;  
+  right: 15px;  
+  width: 50px;  
+  height: 50px;  
+  border-radius: 50%;  
+  display: flex;  
+  align-items: center;  
+  justify-content: center;  
+  font-size: 22px;  
+  color: white;  
+  text-decoration: none;  
+}  
+
+.whatsapp { bottom: 80px; background: #25D366; }  
+.tiktok { bottom: 20px; background: #000; }  
+
+fieldset {
+   background-color:white;
+   }
+</style>  
+
+</head>  
+
+<body>  
+
+<header class="navbar">  
+  <div class="logo">🌐 Build2impact</div><strong>single page</strong> 
+</header>  
+
+<div class="slider">  
+  <div class="slides">  
+
+    <div class="slide">  
+      <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=60">  
+      <div class="text-overlay">We Build Powerful Websites 🚀</div>  
+    </div>  
+
+    <div class="slide">  
+      <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=60">  
+      <div class="text-overlay">Modern UI/UX Design 💡</div>  
+    </div>  
+
+    <div class="slide">  
+      <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=800&q=60">  
+      <div class="text-overlay">Build 2 Impact 🌍</div>  
+    </div>  
+
+  </div>  
+</div>  
+
+<div class="box">  
+ <p>My name is <strong>Aiyeola Anjola</strong>. I build websites and designs using <strong>Code</strong> and <strong>WordPress</strong>.</p>  
+</div>  
+
+<h3>Our Services</h3>  
+<div class="services">  
+  <div class="card">🌐 Web Design</div>  
+  <div class="card">🎬 Animation</div>  
+  <div class="card">🎨 Graphic Design</div>  
+</div>  <p></p>
+
+
+
+<fieldset><a href="https://www.tiktok.com/@ajboy227" target="_blank">👉 Visit TikTok Page</a></fieldset>
+
+
+<!-- 📩 CONTACT -->
+<div class="box">
+  <h3>Contact Me</h3>
+ <button> 📧 <a href="mailto:anjolaoluwaaiyeola@gmail.com">anjolaoluwaaiyeola@gmail.com</a></button><p></p>
+‎ 
+  <button><p>📞 
+‎: <a href="tel:09011995225">09011995225</a></button>
+</div>
+<div class="box">🌐Build2impact</div>
+  
+
+<div class="box">  
+
+<h3>Interested? fill in your info:</h3>  
+
+<form onsubmit="sendWhatsApp(event)">  
+  <input type="text" id="name" placeholder="Your Name" required>  
+  <input type="text" id="service" placeholder="What do you need?" required>  
+  <textarea id="message" placeholder="Project Details"></textarea>  
+  <button type="submit">Send via WhatsApp</button>  
+</form>  
+</div>  
+
+
+<a class="whatsapp" href="https://wa.me/2349011995225" target="_blank">  
+  <i class="fab fa-whatsapp"></i>  
+</a>  
+
+<a class="tiktok" href="https://www.tiktok.com/@ajboy227" target="_blank">  
+  <i class="fab fa-tiktok"></i>  
+</a>  
+
+<script>  
+function sendWhatsApp(e){  
+  e.preventDefault();  
+
+  let name = document.getElementById("name").value;  
+  let service = document.getElementById("service").value;  
+  let message = document.getElementById("message").value;  
+
+  let url = "https://wa.me/2349011995225?text="  
+  + "Name: " + name + "%0A"  
+  + "Service: " + service + "%0A"  
+  + "Message: " + message;  
+
+  window.open(url, "_blank");  
+}  
+</script>  
+<div class="card"><h2>Hire me</h2>
+</div>
+<footer style="margin-top: 40px;">  
+  <p><em>©2026 Build2impact. All rights reserved.</em></p>  
+</footer>  
+
+</body>  
+</html> 
